@@ -1,0 +1,14 @@
+{
+  "antar_profile": "phone",
+  "format": 1,
+  "for": "SM-S948",
+  "name": "S26 Ultra 2",
+  "keep_free_mb": 1000,
+  "headroom_mb": 400,
+  "pause_warm_ms": 0,
+  "pause_hot_ms": 120,
+  "swap_limit_mb": 400,
+  "free_limit_mb": 500,
+  "away_seconds": 120,
+  "ease_early": 0
+}

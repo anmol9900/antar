@@ -1,0 +1,16 @@
+{
+  "antar_profile": "model",
+  "format": 1,
+  "for": "qwen4-35b-a3b",
+  "name": "Qwen for S26 Ultra 3",
+  "reader_threads": 8,
+  "draft_depth": 3,
+  "fewer_when_unsure": 1,
+  "prompt_chunk": 512,
+  "grouped": 1,
+  "read_ahead": 2,
+  "cache_cap_mb": 2048,
+  "cache_measured_mb": 2048,
+  "context": 8192,
+  "switches": 35
+}

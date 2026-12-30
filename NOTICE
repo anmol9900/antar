@@ -1,0 +1,15 @@
+Antar
+Copyright 2026 Anmol Sharma (anmol9900)
+https://github.com/anmol9900/antar
+
+Antar is licensed under the Apache License, Version 2.0 (LICENSE). If you pass on Antar, or something made from it, the
+licence asks you to keep this notice.
+
+Antar's engine is built from TensorFold with changes by Antar:
+
+  TensorFold
+  Copyright 2026 TensorFold contributors
+  https://github.com/ashhart/TensorFold
+
+TensorFold is licensed under the Apache License, Version 2.0 from 0.6.0. Code written before 0.6.0 keeps its MIT notice.
+Its licences and third-party notices are in licenses/TensorFold/. More credits are in THIRD_PARTY_NOTICES.md.

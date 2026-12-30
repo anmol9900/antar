@@ -1,0 +1,114 @@
+= attn_res_normalize_values true
+= d_rel 16
+= final_logit_softcapping 30.0
+= head_dim 128
+= hidden_size 2304
+= intermediate_size 1152
+= log_scaling_alpha 0.1
+= log_scaling_n_floor 8192
+= mlp_gate_softcap 4.0
+= mlp_up_softcap 25.0
+= n_layers_per_attn_res_block 6
+= n_routed_experts 128
+= n_shared_experts 0
+= num_attention_heads 24
+= num_experts_per_tok 8
+= num_hidden_layers 24
+= num_key_value_heads 8
+= o_bias false
+= q_bias false
+= qk_l2_clip_threshold 22.627416997969522
+= rel_extent 1024
+= rel_l2_clip_threshold 8.0
+= rms_norm_eps 1e-06
+= route_scale 8.0
+= sconv_kernel_size 4
+= sliding_window_size 1024
+= swa_head_dim 128
+= swa_num_attention_heads 24
+= swa_num_key_value_heads 8
+= unpadded_vocab_size 200058
+= use_gate_bias true
+= use_value_norm_no_gamma true
+= vocab_size 201024
+19 F32 2304 model.llm.attn_res.attn_queries.N
+4 F32 3x2304 model.llm.attn_res.attn_queries.N
+24 F32 2304 model.llm.attn_res.mlp_queries.N
+1 F32 2304 model.llm.attn_res.output_query
+1 F16 9x256 model.llm.embed.signs
+1 I16 201024x873 model.llm.embed.trellis
+1 BF16 2304 model.llm.embed_norm.weight
+24 F16 24x2304 model.llm.layers.N.attn.attn_sink_proj.weight
+24 I32 - model.llm.layers.N.attn.gate_attn.mul1
+24 F16 2304 model.llm.layers.N.attn.gate_attn.suh
+24 F16 3072 model.llm.layers.N.attn.gate_attn.svh
+24 I16 144x192x112 model.llm.layers.N.attn.gate_attn.trellis
+4 F16 4x1024 model.llm.layers.N.attn.k_sconv.static_w
+20 F16 1024x1x4 model.llm.layers.N.attn.k_sconv.weight
+4 F16 32x2304 model.llm.layers.N.attn.k_sconv.weight_proj
+24 F16 24x128 model.llm.layers.N.attn.q_l2_clip.scale
+24 F16 24x16 model.llm.layers.N.attn.rel_l2_clip.scale
+24 F16 16x1024 model.llm.layers.N.attn.rel_logits_proj.proj
+4 F16 4x1024 model.llm.layers.N.attn.v_sconv.static_w
+20 F16 1024x1x4 model.llm.layers.N.attn.v_sconv.weight
+4 F16 32x2304 model.llm.layers.N.attn.v_sconv.weight_proj
+24 I32 - model.llm.layers.N.attn.wk_dv.mul1
+24 F16 2304 model.llm.layers.N.attn.wk_dv.suh
+24 F16 1024 model.llm.layers.N.attn.wk_dv.svh
+24 I16 144x64x112 model.llm.layers.N.attn.wk_dv.trellis
+24 I32 - model.llm.layers.N.attn.wo_ud.mul1
+24 F16 3072 model.llm.layers.N.attn.wo_ud.suh
+24 F16 2304 model.llm.layers.N.attn.wo_ud.svh
+24 I16 192x144x112 model.llm.layers.N.attn.wo_ud.trellis
+24 I32 - model.llm.layers.N.attn.wq_du.mul1
+24 F16 2304 model.llm.layers.N.attn.wq_du.suh
+24 F16 3072 model.llm.layers.N.attn.wq_du.svh
+24 I16 144x192x112 model.llm.layers.N.attn.wq_du.trellis
+24 I32 - model.llm.layers.N.attn.wr_du.mul1
+24 F16 2304 model.llm.layers.N.attn.wr_du.suh
+24 F16 384 model.llm.layers.N.attn.wr_du.svh
+24 I16 144x24x112 model.llm.layers.N.attn.wr_du.trellis
+24 I32 - model.llm.layers.N.attn.wv_dv.mul1
+24 F16 2304 model.llm.layers.N.attn.wv_dv.suh
+24 F16 1024 model.llm.layers.N.attn.wv_dv.svh
+24 I16 144x64x112 model.llm.layers.N.attn.wv_dv.trellis
+20 BF16 2304 model.llm.layers.N.attn_norm.weight
+24 F16 2304x1x4 model.llm.layers.N.attn_sconv.weight
+12 F16 64x4608 model.llm.layers.N.controllers.attn.down_weight
+12 F16 2304x64 model.llm.layers.N.controllers.attn.forget_weight
+12 F16 2304x64 model.llm.layers.N.controllers.attn.gain_weight
+12 F16 64x4608 model.llm.layers.N.controllers.k.down_weight
+12 F16 2304x64 model.llm.layers.N.controllers.k.forget_weight
+12 F16 2304x64 model.llm.layers.N.controllers.k.gain_weight
+12 F16 64x4608 model.llm.layers.N.controllers.mlp.down_weight
+12 F16 2304x64 model.llm.layers.N.controllers.mlp.forget_weight
+12 F16 2304x64 model.llm.layers.N.controllers.mlp.gain_weight
+12 F16 64x4608 model.llm.layers.N.controllers.v.down_weight
+12 F16 2304x64 model.llm.layers.N.controllers.v.forget_weight
+12 F16 2304x64 model.llm.layers.N.controllers.v.gain_weight
+4 BF16 2304 model.llm.layers.N.k_input_norm.weight
+3072 I32 - model.llm.layers.N.mlp.experts.N.down_proj.mul1
+3072 F16 1152 model.llm.layers.N.mlp.experts.N.down_proj.suh
+3072 F16 2304 model.llm.layers.N.mlp.experts.N.down_proj.svh
+3072 I16 72x144x48 model.llm.layers.N.mlp.experts.N.down_proj.trellis
+3072 I32 - model.llm.layers.N.mlp.experts.N.gate_proj.mul1
+3072 F16 2304 model.llm.layers.N.mlp.experts.N.gate_proj.suh
+3072 F16 1152 model.llm.layers.N.mlp.experts.N.gate_proj.svh
+3072 I16 144x72x48 model.llm.layers.N.mlp.experts.N.gate_proj.trellis
+3072 I32 - model.llm.layers.N.mlp.experts.N.up_proj.mul1
+3072 F16 2304 model.llm.layers.N.mlp.experts.N.up_proj.suh
+3072 F16 1152 model.llm.layers.N.mlp.experts.N.up_proj.svh
+3072 I16 144x72x48 model.llm.layers.N.mlp.experts.N.up_proj.trellis
+24 F16 128 model.llm.layers.N.mlp.gate.bias
+24 F16 128x2304 model.llm.layers.N.mlp.gate.weight
+24 BF16 2304 model.llm.layers.N.mlp_norm.weight
+24 F16 2304x1x4 model.llm.layers.N.mlp_sconv.weight
+4 BF16 2304 model.llm.layers.N.q_input_norm.weight
+4 BF16 2304 model.llm.layers.N.v_input_norm.weight
+1 F32 24x2304 model.llm.middle_cycle_cross_pass_kv_queries
+1 F32 24x2304 model.llm.middle_cycle_cross_pass_queries
+1 BF16 2304 model.llm.norm.weight
+1 I32 - model.llm.unembed.mul1
+1 F16 2304 model.llm.unembed.suh
+1 F16 201088 model.llm.unembed.svh
+1 I16 144x12568x80 model.llm.unembed.trellis

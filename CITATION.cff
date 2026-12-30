@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Antar in your work, please credit it like this."
+title: "Antar: a 35B model running fully on an Android phone"
+type: software
+authors:
+  - family-names: "Sharma"
+    given-names: "Anmol"
+    alias: "anmol9900"
+version: "1.1"
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/anmol9900/antar"
